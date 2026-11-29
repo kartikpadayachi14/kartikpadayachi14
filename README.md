@@ -37,10 +37,10 @@ Each repo's README lists what works and its known limitations.
 
 ## Experience
 
-**Research Internship, Deep Learning** (remote, Germany) · 06/2026 – ongoing
+**Research Internship, Deep Learning** (remote, Germany) · 06/2026 – ongoing<br>
 Analysing what LSTM hidden states learn from noisy time series: anomaly response, correlation of hidden units with the clean signal, and comparison against baselines on held-out data (PyTorch).
 
-**Machine Learning Intern**, Scantech Solution (Mumbai, India) · 08/2023 – 02/2024
+**Machine Learning Intern**, Scantech Solution (Mumbai, India) · 08/2023 – 02/2024<br>
 Data preparation, exploratory analysis and model training on 15,000+ structured records (Python, Pandas, SQL, scikit-learn, TensorFlow).
 
 ---
