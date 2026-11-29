@@ -12,12 +12,12 @@ I build practical AI applications: retrieval-augmented generation (RAG), LLM ass
 
 ## What I work with
 
-**Languages:** Python, SQL
-**ML / Deep learning:** PyTorch, TensorFlow, scikit-learn
-**LLMs / GenAI:** RAG, LangChain, LangGraph, Hugging Face Transformers, Sentence Transformers, FAISS, BM25, Gemini API, Ollama
-**Backend & MLOps:** FastAPI, Docker, MLflow, GitHub Actions, Git
-**Data:** Pandas, NumPy, Matplotlib, Seaborn, Power BI
-**Databases (coursework):** Neo4j, Redis, RavenDB
+- **Languages:** Python, SQL
+- **ML / Deep learning:** PyTorch, TensorFlow, scikit-learn
+- **LLMs / GenAI:** RAG, LangChain, LangGraph, Hugging Face Transformers, Sentence Transformers, FAISS, BM25, Gemini API, Ollama
+- **Backend & MLOps:** FastAPI, Docker, MLflow, GitHub Actions, Git
+- **Data:** Pandas, NumPy, Matplotlib, Seaborn, Power BI
+- **Databases (coursework):** Neo4j, Redis, RavenDB
 
 ---
 
