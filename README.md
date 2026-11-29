@@ -6,7 +6,7 @@ I build practical AI applications: retrieval-augmented generation (RAG), LLM ass
 
 🎯 **Looking for a mandatory internship (Pflichtpraktikum), 3–6 months, full-time, in Germany.** I hold a German residence permit and I'm happy to relocate.
 
-📫 kartikpadayachi14@gmail.com
+📫 kartikpadayachi14@gmail.com · [LinkedIn](https://www.linkedin.com/in/kartik-padayachi-1701b924b/)
 
 ---
 
